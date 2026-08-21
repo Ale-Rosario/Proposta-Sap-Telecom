@@ -3,26 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Proposta Comercial · SAP Telecom · Neurin</title>
-<meta name="description" content="Proposta Comercial de Gestão Estratégica de Marketing Digital — Neurin para SAP Telecom.">
+<meta name="robots" content="noindex, nofollow">
+<title>Proposta · SAP Telecom &amp; SAP Consultoria · Neurin</title>
+<meta name="description" content="Proposta Comercial de Marketing Digital — Neurin para SAP Telecom e SAP Consultoria.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Space+Mono:wght@400&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#060D14;
-    --bg-2:#0A141E;
-    --surface:#0E1B26;
-    --surface-2:#11212E;
-    --line:rgba(0,224,168,.14);
-    --line-soft:rgba(255,255,255,.07);
-    --mint:#00E0A8;
-    --mint-soft:#5AF0CE;
-    --cyan:#38C9E0;
-    --deep:#00A383;
-    --text:#E8F2F0;
-    --muted:#8FA3A6;
-    --muted-2:#5F727A;
+    --bg:#060D14;--bg-2:#0A141E;--surface:#0E1B26;--surface-2:#11212E;
+    --line:rgba(0,224,168,.14);--line-soft:rgba(255,255,255,.07);
+    --mint:#00E0A8;--cyan:#38C9E0;--deep:#00A383;
+    --text:#E8F2F0;--muted:#8FA3A6;--muted-2:#5F727A;
     --display:"Space Grotesk",system-ui,sans-serif;
     --body:"Inter",system-ui,sans-serif;
     --mono:"Space Mono",ui-monospace,monospace;
@@ -30,526 +22,537 @@
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{
-    background:var(--bg);
-    color:var(--text);
-    font-family:var(--body);
-    line-height:1.6;
-    -webkit-font-smoothing:antialiased;
-    overflow-x:hidden;
-  }
+  body{background:var(--bg);color:var(--text);font-family:var(--body);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
   a{color:inherit;text-decoration:none}
 
-  /* scroll progress */
-  #progress{position:fixed;top:0;left:0;height:2px;width:0;z-index:120;
-    background:linear-gradient(90deg,var(--deep),var(--mint),var(--cyan));
-    box-shadow:0 0 12px rgba(0,224,168,.6)}
+  #progress{position:fixed;top:0;left:0;height:2px;width:0;z-index:120;background:linear-gradient(90deg,var(--deep),var(--mint),var(--cyan));box-shadow:0 0 12px rgba(0,224,168,.6)}
 
-  /* nav */
-  nav{position:fixed;top:0;left:0;right:0;z-index:100;
-    display:flex;align-items:center;justify-content:space-between;
-    padding:16px clamp(20px,5vw,52px);
-    background:rgba(6,13,20,.55);backdrop-filter:blur(12px);
-    border-bottom:1px solid var(--line-soft);transition:background .3s}
-  .brand{display:flex;align-items:center;gap:10px;font-family:var(--display);
-    font-weight:700;letter-spacing:.22em;font-size:.82rem}
-  .brand .dot{width:9px;height:9px;border-radius:50%;background:var(--mint);
-    box-shadow:0 0 10px var(--mint);animation:pulse 2.6s ease-in-out infinite}
-  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
-  .nav-meta{font-family:var(--mono);font-size:.66rem;letter-spacing:.12em;
-    color:var(--muted);text-transform:uppercase}
-  .nav-cta{font-family:var(--mono);font-size:.7rem;letter-spacing:.1em;
-    text-transform:uppercase;border:1px solid var(--mint);color:var(--mint);
-    padding:9px 16px;border-radius:2px;transition:.25s}
+  nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;
+    padding:16px clamp(20px,5vw,52px);background:rgba(6,13,20,.6);backdrop-filter:blur(12px);border-bottom:1px solid var(--line-soft)}
+  .brand{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:700;letter-spacing:.22em;font-size:.82rem}
+  .brand .dot{width:9px;height:9px;border-radius:50%;background:var(--mint);box-shadow:0 0 10px var(--mint)}
+  .nav-meta{font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;color:var(--muted);text-transform:uppercase}
+  .nav-cta{font-family:var(--mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--mint);color:var(--mint);
+    padding:9px 16px;border-radius:2px;transition:.25s;cursor:pointer;background:none}
   .nav-cta:hover{background:var(--mint);color:#04130E;box-shadow:0 0 22px rgba(0,224,168,.35)}
+  .back{font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);cursor:pointer;background:none;border:none}
+  .back:hover{color:var(--mint)}
   @media(max-width:720px){.nav-meta{display:none}}
 
-  /* hero */
-  header{position:relative;min-height:100svh;display:flex;align-items:center;
-    padding:120px clamp(20px,5vw,52px) 70px;overflow:hidden}
+  header{position:relative;min-height:100svh;display:flex;align-items:center;padding:120px clamp(20px,5vw,52px) 70px;overflow:hidden}
   #mesh{position:absolute;inset:0;width:100%;height:100%;z-index:0;opacity:.9}
-  header::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
-    background:radial-gradient(120% 90% at 78% 18%,transparent 30%,rgba(6,13,20,.55) 78%,var(--bg) 100%)}
+  header::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(120% 90% at 78% 18%,transparent 30%,rgba(6,13,20,.55) 78%,var(--bg) 100%)}
   .hero-inner{position:relative;z-index:2;max-width:var(--maxw);margin:0 auto;width:100%}
-  .eyebrow{font-family:var(--mono);font-size:.74rem;letter-spacing:.34em;
-    text-transform:uppercase;color:var(--mint);display:flex;align-items:center;gap:12px}
-  .eyebrow::before{content:"";width:26px;height:1px;background:var(--mint);
-    box-shadow:0 0 8px var(--mint)}
-  h1{font-family:var(--display);font-weight:700;letter-spacing:-.02em;
-    font-size:clamp(2.4rem,6.6vw,4.6rem);line-height:1.02;margin:22px 0 18px;
-    max-width:16ch}
-  h1 .grad{background:linear-gradient(105deg,var(--mint),var(--cyan));
-    -webkit-background-clip:text;background-clip:text;color:transparent}
-  .hero-sub{font-size:clamp(1rem,2vw,1.18rem);color:var(--muted);max-width:46ch;font-weight:400}
-
-  .meta-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;
-    margin-top:46px;border:1px solid var(--line);background:var(--line);
-    border-radius:4px;overflow:hidden;max-width:760px}
-  .meta-cell{background:rgba(10,20,30,.72);padding:18px 20px;backdrop-filter:blur(4px)}
-  .meta-cell .k{font-family:var(--mono);font-size:.62rem;letter-spacing:.2em;
-    text-transform:uppercase;color:var(--mint);margin-bottom:7px}
-  .meta-cell .v{font-family:var(--display);font-weight:500;font-size:.98rem;color:var(--text)}
+  .eyebrow{font-family:var(--mono);font-size:.74rem;letter-spacing:.32em;text-transform:uppercase;color:var(--mint);display:flex;align-items:center;gap:12px}
+  .eyebrow::before{content:"";width:26px;height:1px;background:var(--mint);box-shadow:0 0 8px var(--mint)}
+  h1{font-family:var(--display);font-weight:700;letter-spacing:-.02em;font-size:clamp(2.3rem,6.4vw,4.4rem);line-height:1.02;margin:22px 0 18px;max-width:17ch}
+  h1 .grad{background:linear-gradient(105deg,var(--mint),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero-sub{font-size:clamp(1rem,2vw,1.18rem);color:var(--muted);max-width:50ch}
+  .meta-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin-top:44px;border:1px solid var(--line);background:var(--line);border-radius:4px;overflow:hidden;max-width:780px}
+  .meta-cell{background:rgba(10,20,30,.72);padding:18px 20px}
+  .meta-cell .k{font-family:var(--mono);font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mint);margin-bottom:7px}
+  .meta-cell .v{font-family:var(--display);font-weight:500;font-size:.95rem}
   @media(max-width:640px){.meta-grid{grid-template-columns:1fr}}
 
-  /* sections */
   main{position:relative;z-index:2}
-  section{max-width:var(--maxw);margin:0 auto;padding:clamp(64px,9vw,120px) clamp(20px,5vw,52px)}
-  .sec-head{margin-bottom:42px}
-  .sec-head h2{font-family:var(--display);font-weight:600;letter-spacing:-.015em;
-    font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.08;margin-top:16px;max-width:20ch}
+  section{max-width:var(--maxw);margin:0 auto;padding:clamp(60px,8vw,110px) clamp(20px,5vw,52px)}
+  .sec-head{margin-bottom:38px}
+  .sec-head h2{font-family:var(--display);font-weight:600;letter-spacing:-.015em;font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.08;margin-top:16px;max-width:22ch}
   .sec-head h2 .accent{color:var(--mint)}
-  .lead{font-size:1.06rem;color:var(--muted);max-width:62ch;margin-top:8px}
+  .lead{font-size:1.05rem;color:var(--muted);max-width:64ch;margin-top:10px}
   p.body{color:var(--muted);max-width:64ch;margin-top:16px}
   .divider{height:1px;background:linear-gradient(90deg,var(--line),transparent);max-width:var(--maxw);margin:0 auto}
 
-  /* mission band */
-  .mission{position:relative;border:1px solid var(--line);border-radius:6px;
-    padding:clamp(28px,4vw,46px);background:
-      linear-gradient(180deg,rgba(0,224,168,.05),transparent 60%),var(--surface)}
-  .mission .quote{font-family:var(--display);font-weight:500;font-size:clamp(1.3rem,2.8vw,1.9rem);
-    line-height:1.25;color:var(--text);max-width:24ch}
+  .mission{border:1px solid var(--line);border-radius:6px;padding:clamp(26px,4vw,44px);background:linear-gradient(180deg,rgba(0,224,168,.05),transparent 60%),var(--surface)}
+  .mission .quote{font-family:var(--display);font-weight:500;font-size:clamp(1.3rem,2.8vw,1.9rem);line-height:1.25;max-width:26ch}
   .mission .quote em{color:var(--mint);font-style:normal}
   .mission p{color:var(--muted);margin-top:20px;max-width:64ch}
 
-  /* diagnostic list */
-  .diag{display:grid;gap:16px;margin-top:8px}
-  .diag-item{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start;
-    padding:20px 22px;border:1px solid var(--line-soft);border-radius:5px;
-    background:var(--surface);transition:.3s}
-  .diag-item:hover{border-color:var(--line);transform:translateX(4px)}
-  .diag-item .ix{font-family:var(--mono);font-size:.8rem;color:var(--mint);padding-top:3px}
-  .diag-item h4{font-family:var(--display);font-weight:600;font-size:1.02rem;margin-bottom:4px}
-  .diag-item p{color:var(--muted);font-size:.95rem}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  @media(max-width:760px){.two{grid-template-columns:1fr}}
+  .brandcard{border:1px solid var(--line-soft);border-radius:8px;background:var(--surface);padding:28px 26px;position:relative;overflow:hidden;transition:.3s}
+  .brandcard::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--mint),transparent);opacity:.6}
+  .brandcard:hover{border-color:var(--line);transform:translateY(-4px)}
+  .brandcard .tag{font-family:var(--mono);font-size:.66rem;letter-spacing:.18em;color:var(--mint);text-transform:uppercase}
+  .brandcard h3{font-family:var(--display);font-weight:600;font-size:1.25rem;margin:10px 0 10px}
+  .brandcard p{color:var(--muted);font-size:.94rem}
 
-  /* pillars */
-  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-  @media(max-width:860px){.pillars{grid-template-columns:1fr}}
-  .pillar{border:1px solid var(--line-soft);border-radius:6px;background:var(--surface);
-    padding:26px 24px;position:relative;overflow:hidden;transition:.3s}
-  .pillar::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;
-    background:linear-gradient(90deg,var(--mint),transparent);opacity:0;transition:.3s}
-  .pillar:hover{border-color:var(--line);transform:translateY(-5px)}
-  .pillar:hover::before{opacity:1}
-  .pillar .tag{font-family:var(--mono);font-size:.66rem;letter-spacing:.2em;color:var(--mint);
-    text-transform:uppercase}
-  .pillar h3{font-family:var(--display);font-weight:600;font-size:1.18rem;margin:12px 0 14px}
-  .pillar ul{list-style:none}
-  .pillar li{position:relative;padding-left:20px;color:var(--muted);font-size:.92rem;margin-bottom:11px}
-  .pillar li::before{content:"";position:absolute;left:0;top:9px;width:7px;height:7px;
-    border-radius:50%;border:1.5px solid var(--mint)}
-  .pillar li b{color:var(--text);font-weight:600}
-
-  /* timeline */
-  .timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:0;
-    border:1px solid var(--line);border-radius:6px;overflow:hidden}
-  @media(max-width:860px){.timeline{grid-template-columns:1fr}}
-  .phase{padding:28px 26px;background:var(--surface);border-right:1px solid var(--line-soft);
-    position:relative;transition:.3s}
-  .phase:last-child{border-right:none}
-  @media(max-width:860px){.phase{border-right:none;border-bottom:1px solid var(--line-soft)}
-    .phase:last-child{border-bottom:none}}
-  .phase:hover{background:var(--surface-2)}
-  .phase .num{font-family:var(--display);font-weight:700;font-size:2.4rem;
-    color:transparent;-webkit-text-stroke:1.4px var(--deep);line-height:1}
-  .phase .pname{font-family:var(--mono);font-size:.68rem;letter-spacing:.18em;
-    text-transform:uppercase;color:var(--mint);margin:14px 0 10px}
-  .phase h4{font-family:var(--display);font-weight:500;font-size:1.02rem;margin-bottom:14px;color:var(--text)}
-  .phase .goal{font-size:.86rem;color:var(--muted);padding-top:12px;border-top:1px dashed var(--line-soft)}
-  .phase .goal span{color:var(--mint-soft);font-family:var(--mono);font-size:.62rem;
-    letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:5px}
-
-  /* value callout */
-  .value{border-left:2px solid var(--mint);padding:8px 0 8px 26px;margin-top:4px}
-  .value p{font-family:var(--display);font-weight:400;font-size:clamp(1.15rem,2.4vw,1.55rem);
-    line-height:1.35;color:var(--text);max-width:34ch}
-  .value p b{color:var(--mint);font-weight:600}
-
-  /* services */
   .services{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
   @media(max-width:760px){.services{grid-template-columns:1fr}}
-  .svc{border:1px solid var(--line-soft);border-radius:6px;background:var(--surface);
-    padding:26px 24px;transition:.3s;display:flex;gap:18px;align-items:flex-start}
+  .svc{border:1px solid var(--line-soft);border-radius:8px;background:var(--surface);padding:24px 22px;transition:.3s;display:flex;gap:16px;align-items:flex-start}
   .svc:hover{border-color:var(--line);background:var(--surface-2)}
-  .svc .ico{flex:none;width:42px;height:42px;border-radius:8px;display:grid;place-items:center;
-    border:1px solid var(--line);background:rgba(0,224,168,.06)}
+  .svc .ico{flex:none;width:42px;height:42px;border-radius:9px;display:grid;place-items:center;border:1px solid var(--line);background:rgba(0,224,168,.06)}
   .svc .ico svg{width:21px;height:21px;stroke:var(--mint);fill:none;stroke-width:1.6}
-  .svc h4{font-family:var(--display);font-weight:600;font-size:1.06rem;margin-bottom:7px}
-  .svc p{color:var(--muted);font-size:.92rem}
+  .svc h4{font-family:var(--display);font-weight:600;font-size:1.04rem;margin-bottom:6px}
+  .svc p{color:var(--muted);font-size:.91rem}
 
-  /* methodology */
-  .method{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
-  @media(max-width:760px){.method{grid-template-columns:1fr}}
+  .delivs{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  @media(max-width:680px){.delivs{grid-template-columns:1fr 1fr}}
+  .dv{border:1px solid var(--line-soft);border-radius:8px;background:var(--surface);padding:22px 20px;text-align:center;transition:.3s}
+  .dv:hover{border-color:var(--mint);background:var(--surface-2)}
+  .dv .big{font-family:var(--display);font-weight:700;font-size:2.1rem;color:var(--mint);line-height:1}
+  .dv .lb{font-size:.86rem;color:var(--muted);margin-top:8px}
+  .dv .sm{font-family:var(--mono);font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2);margin-top:6px}
+  .deliv-note{margin-top:16px;border-left:2px solid var(--mint);padding:6px 0 6px 18px;color:var(--muted);font-size:.92rem}
+  .deliv-note b{color:var(--text)}
+
+  .method{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  @media(max-width:820px){.method{grid-template-columns:1fr 1fr}}
+  @media(max-width:520px){.method{grid-template-columns:1fr}}
   .step{padding:22px;border-top:2px solid var(--deep);background:var(--surface)}
-  .step .sk{font-family:var(--mono);font-size:.64rem;letter-spacing:.16em;color:var(--mint);
-    text-transform:uppercase}
-  .step h4{font-family:var(--display);font-weight:600;font-size:1.04rem;margin:10px 0 8px}
-  .step p{color:var(--muted);font-size:.9rem}
+  .step .sk{font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;color:var(--mint);text-transform:uppercase}
+  .step h4{font-family:var(--display);font-weight:600;font-size:1.02rem;margin:9px 0 7px}
+  .step p{color:var(--muted);font-size:.89rem}
 
-  /* pricing */
-  .pricing{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:26px}
+  .pricing{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:22px}
   @media(max-width:720px){.pricing{grid-template-columns:1fr}}
-  .price{border:1px solid var(--line-soft);border-radius:8px;padding:30px 28px;
-    background:var(--surface);position:relative;transition:.3s}
+  .price{border:1px solid var(--line-soft);border-radius:8px;padding:28px 26px;background:var(--surface);position:relative;transition:.3s}
   .price:hover{transform:translateY(-4px)}
-  .price.feat{border-color:var(--mint);background:
-    linear-gradient(180deg,rgba(0,224,168,.08),transparent 55%),var(--surface);
-    box-shadow:0 0 40px rgba(0,224,168,.08)}
-  .price .badge{position:absolute;top:-10px;right:22px;font-family:var(--mono);
-    font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;background:var(--mint);
-    color:#04130E;padding:5px 11px;border-radius:2px;font-weight:700}
-  .price .period{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;
-    text-transform:uppercase;color:var(--mint)}
-  .price .desc{color:var(--muted);font-size:.94rem;margin:12px 0 22px;min-height:42px}
-  .price .amount{font-family:var(--display);font-weight:700;font-size:clamp(2rem,4vw,2.7rem);
-    color:var(--text);letter-spacing:-.02em}
-  .price .amount small{font-family:var(--body);font-weight:400;font-size:.9rem;color:var(--muted-2);
-    letter-spacing:0}
-  .fidelity{display:flex;align-items:center;gap:12px;font-size:.92rem;color:var(--muted);
-    border:1px dashed var(--line);border-radius:5px;padding:16px 20px;background:rgba(0,224,168,.03)}
+  .price.feat{border-color:var(--mint);background:linear-gradient(180deg,rgba(0,224,168,.08),transparent 55%),var(--surface);box-shadow:0 0 40px rgba(0,224,168,.08)}
+  .price .badge{position:absolute;top:-10px;right:22px;font-family:var(--mono);font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;background:var(--mint);color:#04130E;padding:5px 11px;border-radius:2px;font-weight:700}
+  .price .period{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mint)}
+  .price .desc{color:var(--muted);font-size:.92rem;margin:12px 0 20px;min-height:40px}
+  .price .amount{font-family:var(--display);font-weight:700;font-size:clamp(1.9rem,4vw,2.6rem);letter-spacing:-.02em}
+  .price .amount small{font-family:var(--body);font-weight:400;font-size:.9rem;color:var(--muted-2)}
+  .fidelity{display:flex;align-items:center;gap:12px;font-size:.92rem;color:var(--muted);border:1px dashed var(--line);border-radius:5px;padding:15px 18px;background:rgba(0,224,168,.03);margin-bottom:12px}
   .fidelity b{color:var(--text)}
-  .fidelity .dot{width:8px;height:8px;border-radius:50%;background:var(--mint);flex:none;
-    box-shadow:0 0 8px var(--mint)}
+  .fidelity .dot{width:8px;height:8px;border-radius:50%;background:var(--mint);flex:none;box-shadow:0 0 8px var(--mint)}
 
-  /* next steps */
-  .nextsteps{counter-reset:ns;display:grid;gap:14px}
-  .ns-item{counter-increment:ns;display:flex;align-items:center;gap:20px;
-    padding:20px 24px;border:1px solid var(--line-soft);border-radius:5px;background:var(--surface);
-    transition:.3s}
-  .ns-item:hover{border-color:var(--line);transform:translateX(4px)}
-  .ns-item::before{content:counter(ns,decimal-leading-zero);font-family:var(--display);
-    font-weight:700;font-size:1.3rem;color:var(--mint);min-width:34px}
-  .ns-item p{color:var(--text);font-size:1rem}
+  .contact{position:relative;border-top:1px solid var(--line);background:linear-gradient(180deg,transparent,rgba(0,224,168,.04))}
+  .contact-inner{max-width:var(--maxw);margin:0 auto;padding:clamp(64px,9vw,110px) clamp(20px,5vw,52px)}
+  .contact h2{font-family:var(--display);font-weight:700;letter-spacing:-.02em;font-size:clamp(2.1rem,6vw,3.8rem);line-height:1.02}
+  .contact h2 .grad{background:linear-gradient(105deg,var(--mint),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .contact .sub{color:var(--muted);margin-top:16px;max-width:48ch;font-size:1.04rem}
+  .cta-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+  .contact-meta{margin-top:50px;padding-top:26px;border-top:1px solid var(--line-soft);display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;font-family:var(--mono);font-size:.7rem;letter-spacing:.08em;color:var(--muted)}
+  .contact-meta .b{color:var(--mint)}
 
-  .note{font-size:.85rem;color:var(--muted-2);margin-top:26px;font-style:italic}
+  .nextsteps{counter-reset:ns;display:grid;gap:12px}
+  .ns-item{counter-increment:ns;display:flex;align-items:center;gap:18px;padding:18px 22px;border:1px solid var(--line-soft);border-radius:5px;background:var(--surface)}
+  .ns-item::before{content:counter(ns,decimal-leading-zero);font-family:var(--display);font-weight:700;font-size:1.2rem;color:var(--mint);min-width:32px}
+  .ns-item p{font-size:.98rem}
+  .note{font-size:.85rem;color:var(--muted-2);margin-top:24px;font-style:italic}
 
-  /* contact */
-  .contact{position:relative;border-top:1px solid var(--line);
-    background:linear-gradient(180deg,transparent,rgba(0,224,168,.04));overflow:hidden}
-  .contact-inner{max-width:var(--maxw);margin:0 auto;padding:clamp(70px,10vw,120px) clamp(20px,5vw,52px)}
-  .contact h2{font-family:var(--display);font-weight:700;letter-spacing:-.02em;
-    font-size:clamp(2.2rem,6vw,4rem);line-height:1.02}
-  .contact h2 .grad{background:linear-gradient(105deg,var(--mint),var(--cyan));
-    -webkit-background-clip:text;background-clip:text;color:transparent}
-  .contact .sub{color:var(--muted);margin-top:16px;max-width:48ch;font-size:1.05rem}
-  .cta-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
-  .btn{font-family:var(--mono);font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;
-    padding:15px 26px;border-radius:3px;transition:.25s;display:inline-flex;align-items:center;gap:10px}
+  .btn{font-family:var(--mono);font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;padding:15px 26px;border-radius:3px;transition:.25s;
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;cursor:pointer;border:none}
   .btn-primary{background:var(--mint);color:#04130E;font-weight:700}
   .btn-primary:hover{box-shadow:0 0 30px rgba(0,224,168,.45);transform:translateY(-2px)}
-  .btn-ghost{border:1px solid var(--line);color:var(--text)}
+  .btn-primary:disabled{opacity:.5;cursor:default;transform:none;box-shadow:none}
+  .btn-ghost{border:1px solid var(--line);color:var(--text);background:transparent}
   .btn-ghost:hover{border-color:var(--mint);color:var(--mint)}
-  .btn svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.7}
-  .contact-meta{margin-top:54px;padding-top:28px;border-top:1px solid var(--line-soft);
-    display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;
-    font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;color:var(--muted)}
-  .contact-meta .brand{color:var(--mint)}
+  .btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7}
 
-  /* reveal */
-  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+  .reveal{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}
   .reveal.in{opacity:1;transform:none}
-  @media(prefers-reduced-motion:reduce){
-    .reveal{opacity:1;transform:none;transition:none}
-    .brand .dot{animation:none}
-    html{scroll-behavior:auto}
+
+  /* ===== CONTRATO ===== */
+  #view-contrato{display:none}
+  #view-contrato.show{display:block}
+  #view-proposta.hide{display:none}
+  .cnav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-content:space-between;
+    padding:16px clamp(18px,5vw,44px);background:rgba(6,13,20,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line-soft)}
+  .wrap{max-width:920px;margin:0 auto;padding:clamp(30px,5vw,56px) clamp(18px,5vw,44px) 90px}
+  h1.ctitle{font-size:clamp(1.8rem,5vw,2.8rem);margin-bottom:14px;max-width:none}
+  .csub{color:var(--muted);max-width:56ch;font-size:1.02rem}
+  .steps{display:flex;gap:8px;margin:32px 0 28px;flex-wrap:wrap}
+  .stp{flex:1;min-width:140px;border:1px solid var(--line-soft);border-radius:7px;background:var(--surface);padding:13px 15px;transition:.3s}
+  .stp.on{border-color:var(--mint);background:linear-gradient(180deg,rgba(0,224,168,.08),transparent),var(--surface)}
+  .stp .n{font-family:var(--mono);font-size:.6rem;letter-spacing:.14em;color:var(--mint);text-transform:uppercase}
+  .stp .t{font-family:var(--display);font-weight:600;font-size:.92rem;margin-top:5px}
+  .panel{border:1px solid var(--line);border-radius:10px;background:var(--surface);padding:clamp(20px,4vw,34px);margin-bottom:20px}
+  .panel h2{font-family:var(--display);font-weight:600;font-size:1.28rem;margin-bottom:8px}
+  .panel .hint{color:var(--muted);font-size:.93rem;margin-bottom:22px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+  @media(max-width:660px){.grid{grid-template-columns:1fr}}
+  .f{display:flex;flex-direction:column;gap:7px}
+  .f.full{grid-column:1/-1}
+  label{font-family:var(--mono);font-size:.63rem;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+  label span{color:var(--mint)}
+  input,select{background:var(--bg-2);border:1px solid var(--line-soft);border-radius:8px;color:var(--text);font-family:var(--body);font-size:.95rem;padding:12px 13px;outline:none;transition:border-color .2s;width:100%}
+  input:focus,select:focus{border-color:var(--mint)}
+  input.err{border-color:#ff6b6b}
+  select{cursor:pointer}option{background:var(--bg-2)}
+  .msg{font-size:.85rem;color:#ff8f8f;margin-top:12px;min-height:16px}
+  .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+  #doc-wrap{display:none}
+  #doc-wrap.show{display:block}
+  .doc{background:#fff;color:#1A2230;border-radius:10px;padding:clamp(24px,5vw,50px);font-size:.9rem;line-height:1.62;max-height:520px;overflow-y:auto}
+  .doc h3{font-family:var(--display);font-size:1.1rem;color:#0B1A2A;text-align:center;margin-bottom:6px;line-height:1.3}
+  .doc .lead-c{text-align:center;color:#5C6672;font-size:.8rem;margin-bottom:22px}
+  .doc h4{font-family:var(--display);font-size:.96rem;color:#00A383;margin:18px 0 6px}
+  .doc p{margin-bottom:9px;text-align:justify}
+  .doc ul{margin:0 0 9px 20px}.doc li{margin-bottom:5px}
+  .doc .sig{margin-top:32px;padding-top:20px;border-top:1px solid #DCE3E2;display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  @media(max-width:600px){.doc .sig{grid-template-columns:1fr}}
+  .doc .sig div{font-size:.82rem}.doc .sig b{display:block;margin-bottom:2px}
+  .doc .sig .ln{border-top:1px solid #1A2230;margin-bottom:6px}
+  .doc .note-sig{margin-top:20px;font-size:.76rem;color:#5C6672;text-align:center;font-style:italic}
+  .gsteps{display:grid;gap:12px;margin-top:4px}
+  .gs{display:grid;grid-template-columns:auto 1fr;gap:16px;padding:15px 17px;border:1px solid var(--line-soft);border-radius:7px;background:var(--bg-2)}
+  .gs .k{font-family:var(--display);font-weight:700;color:var(--mint);font-size:1.05rem;min-width:20px}
+  .gs h5{font-family:var(--display);font-weight:600;font-size:.96rem;margin-bottom:3px}
+  .gs p{color:var(--muted);font-size:.88rem}
+  .gs a{color:var(--mint);border-bottom:1px solid rgba(0,224,168,.4)}
+  .ok{display:none;border:1px solid var(--mint);border-radius:10px;padding:18px 20px;margin-bottom:20px;background:linear-gradient(180deg,rgba(0,224,168,.1),transparent),var(--surface)}
+  .ok.show{display:block}
+  .ok h3{font-family:var(--display);font-weight:600;font-size:1.02rem;color:var(--mint);margin-bottom:6px}
+  .ok p{color:var(--muted);font-size:.91rem}
+  .cfoot{margin-top:40px;padding-top:20px;border-top:1px solid var(--line-soft);font-family:var(--mono);font-size:.64rem;letter-spacing:.08em;color:var(--muted-2);line-height:1.9;text-align:center}
+
+  @media print{
+    @page{size:A4;margin:16mm}
+    body{background:#fff}
+    #view-proposta,#progress,.cnav,.steps,.row,.gsteps,.cfoot,.ok,.panel:not(#panel-doc),
+    h1.ctitle,.csub,.eyebrow,#panel-doc h2,#panel-doc .hint,#doc-actions{display:none!important}
+    .wrap{max-width:none;padding:0}
+    #view-contrato{display:block!important}
+    #doc-wrap{display:block!important}
+    #panel-doc{border:none!important;background:#fff!important;padding:0!important;margin:0!important;display:block!important}
+    .doc{max-height:none!important;overflow:visible!important;padding:0!important;border-radius:0!important;font-size:10.5pt}
+    .doc h3{font-size:13pt}.doc h4{font-size:11pt;page-break-after:avoid}
+    .doc p,.doc li,.doc .sig{page-break-inside:avoid}
   }
+  @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <div id="progress"></div>
 
-<nav>
-  <a href="#topo" class="brand"><span class="dot"></span>NEURIN</a>
-  <span class="nav-meta">Proposta Comercial · SAP Telecom</span>
-  <a href="#contato" class="nav-cta">Aprovar proposta</a>
-</nav>
+<!-- ===================== VIEW: PROPOSTA ===================== -->
+<div id="view-proposta">
+  <nav>
+    <span class="brand"><span class="dot"></span>NEURIN</span>
+    <span class="nav-meta">Proposta · SAP Telecom &amp; SAP Consultoria</span>
+    <button class="nav-cta" data-approve>Aprovar proposta</button>
+  </nav>
 
-<header id="topo">
-  <canvas id="mesh"></canvas>
-  <div class="hero-inner">
-    <div class="eyebrow reveal">Proposta Comercial · 16 de junho de 2026</div>
-    <h1 class="reveal">Gestão Estratégica de <span class="grad">Marketing Digital</span></h1>
-    <p class="hero-sub reveal">Planejamento de posicionamento digital e captação de leads para a SAP Telecom.</p>
-
-    <div class="meta-grid reveal">
-      <div class="meta-cell"><div class="k">Data</div><div class="v">16 de junho de 2026</div></div>
-      <div class="meta-cell"><div class="k">Apresentado a</div><div class="v">Marcelo Almeida — SAP Telecom</div></div>
-      <div class="meta-cell"><div class="k">Apresentado por</div><div class="v">Alessandra Rosário — Neurin</div></div>
+  <header id="topo">
+    <canvas id="mesh"></canvas>
+    <div class="hero-inner">
+      <div class="eyebrow reveal">Proposta Comercial · 21 de agosto de 2026</div>
+      <h1 class="reveal">Gestão Estratégica de <span class="grad">Marketing Digital</span></h1>
+      <p class="hero-sub reveal">Gestão integrada de duas marcas — SAP Telecom &amp; SAP Consultoria — sob uma única estratégia.</p>
+      <div class="meta-grid reveal">
+        <div class="meta-cell"><div class="k">Data</div><div class="v">21 de agosto de 2026</div></div>
+        <div class="meta-cell"><div class="k">Apresentado a</div><div class="v">Marcelo Almeida — SAP Telecom &amp; SAP Consultoria</div></div>
+        <div class="meta-cell"><div class="k">Apresentado por</div><div class="v">Alessandra Rosário — Neurin</div></div>
+      </div>
     </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="sec-head reveal"><div class="eyebrow">Sobre a Neurin</div><h2>Transformando desafios em <span class="accent">oportunidades escaláveis</span></h2></div>
+      <p class="body reveal"><b style="color:var(--text)">Inovação sem estratégia é apenas custo.</b> Na Neurin, combinamos automação digital e Inteligência Artificial para revolucionar a conexão entre marcas e pessoas, criando experiências que aceleram a decisão de compra e fidelizam o consumidor moderno.</p>
+      <p class="body reveal">Esta proposta contempla a gestão de marketing digital de duas marcas do grupo — a SAP Telecom e a nova SAP Consultoria — de forma integrada. Com uma única estratégia, ganhamos escala na produção, consistência de identidade e um ponto de contato unificado, potencializando os resultados das duas operações.</p>
+    </section>
+
+    <div class="divider"></div>
+
+    <section>
+      <div class="sec-head reveal"><div class="eyebrow">As duas marcas</div><h2>Uma estratégia, <span class="accent">dois posicionamentos</span></h2></div>
+      <div class="two">
+        <div class="brandcard reveal"><div class="tag">Marca 01</div><h3>SAP Telecom</h3><p>Provedora de telecomunicações. Reforçar a presença digital, gerar autoridade em conectividade e atrair novos clientes — residenciais e empresariais — na região atendida.</p></div>
+        <div class="brandcard reveal"><div class="tag">Marca 02</div><h3>SAP Consultoria</h3><p>Consultoria em redução de custos em telefonia, TI e internet empresarial. Posicionar a marca como autoridade em economia e eficiência para empresas, gerando leads B2B qualificados.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head reveal"><div class="eyebrow">Escopo de Serviço</div><h2>Um ecossistema digital <span class="accent">integrado</span></h2>
+        <p class="lead">Da atração à fidelização, com produção acelerada por Inteligência Artificial — para as duas marcas.</p></div>
+      <div class="services">
+        <div class="svc reveal"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></div><div><h4>Gestão de Contas</h4><p>Administração profissional dos perfis das duas marcas, com comunicação alinhada a cada uma.</p></div></div>
+        <div class="svc reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.2L18 9l-4.2 1.8L12 15l-1.8-4.2L6 9l4.2-1.8z"/><path d="M18 14l.9 2.1L21 17l-2.1.9L18 20l-.9-2.1L15 17l2.1-.9z"/></svg></div><div><h4>Criação de Conteúdo com IA</h4><p>Artes, roteiros, legendas e criativos com apoio de Inteligência Artificial — mais velocidade e escala.</p></div></div>
+        <div class="svc reveal"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3"/></svg></div><div><h4>Tráfego Pago (Meta &amp; Google Ads)</h4><p>Campanhas segmentadas para cada marca, conforme a verba de anúncios disponibilizada.</p></div></div>
+        <div class="svc reveal"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h6M7 13h10M7 17h4"/></svg></div><div><h4>Presença no LinkedIn</h4><p>Conteúdo de autoridade B2B para as duas marcas, fortalecendo a geração de leads empresariais.</p></div></div>
+        <div class="svc reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16M8 16l3-4 3 2 4-6"/></svg></div><div><h4>Relatórios &amp; Acompanhamento</h4><p>Relatórios mensais de desempenho e alinhamento contínuo de metas e expectativas.</p></div></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head reveal"><div class="eyebrow">Entregáveis semanais</div><h2>Volume de produção <span class="accent">por marca</span></h2></div>
+      <div class="delivs">
+        <div class="dv reveal"><div class="big">3</div><div class="lb">Posts no Feed</div><div class="sm">por semana</div></div>
+        <div class="dv reveal"><div class="big">3</div><div class="lb">Stories</div><div class="sm">por semana</div></div>
+        <div class="dv reveal"><div class="big">3</div><div class="lb">Posts no LinkedIn</div><div class="sm">por semana</div></div>
+        <div class="dv reveal"><div class="big">4</div><div class="lb">Campanhas ativas</div><div class="sm">conforme a verba</div></div>
+      </div>
+      <div class="deliv-note reveal"><b>Volumes por marca:</b> os números acima são entregues para cada uma das duas empresas (SAP Telecom e SAP Consultoria), separadamente.</div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section>
+      <div class="sec-head reveal"><div class="eyebrow">Como trabalhamos</div><h2>Método claro, <span class="accent">do diagnóstico ao resultado</span></h2></div>
+      <div class="method">
+        <div class="step reveal"><div class="sk">Etapa 01</div><h4>Diagnóstico &amp; Planejamento</h4><p>Análise do cenário das duas marcas e definição de metas.</p></div>
+        <div class="step reveal"><div class="sk">Etapa 02</div><h4>Execução &amp; Otimização</h4><p>Publicações constantes e acompanhamento diário das métricas.</p></div>
+        <div class="step reveal"><div class="sk">Etapa 03</div><h4>Conteúdo com IA</h4><p>Uso de Inteligência Artificial para escalar a produção com qualidade.</p></div>
+        <div class="step reveal"><div class="sk">Etapa 04</div><h4>Reunião Mensal</h4><p>Um encontro presencial por mês para alinhamento de metas.</p></div>
+        <div class="step reveal"><div class="sk">Etapa 05</div><h4>Gravação de Conteúdo</h4><p>Duas idas mensais ao local para produção e gravação.</p></div>
+        <div class="step reveal"><div class="sk">Etapa 06</div><h4>Relatórios Mensais</h4><p>Resultados, volume de leads e ROI apresentados todo mês.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head reveal"><div class="eyebrow">Investimento e Condições</div><h2>Um plano que <span class="accent">acompanha o crescimento</span></h2></div>
+      <div class="pricing">
+        <div class="price reveal"><div class="period">Meses 01 ao 03</div><p class="desc">Setup, ajustes e início da gestão das duas marcas.</p><div class="amount">R$ 3.000<small> /mês</small></div></div>
+        <div class="price feat reveal"><div class="badge">Performance</div><div class="period">A partir do Mês 04</div><p class="desc">Gestão de performance e otimização das duas marcas.</p><div class="amount">R$ 4.000<small> /mês</small></div></div>
+      </div>
+      <div class="fidelity reveal"><span class="dot"></span><span>O valor refere-se aos serviços da Neurin. <b>A verba de anúncios é paga à parte</b>, diretamente às plataformas (Meta e Google).</span></div>
+      <div class="fidelity reveal"><span class="dot"></span><span><b>Permanência mínima:</b> 5 meses.</span></div>
+    </section>
+
+    <section>
+      <div class="sec-head reveal"><div class="eyebrow">Próximos Passos</div><h2>Para darmos início <span class="accent">à gestão integrada</span></h2></div>
+      <div class="nextsteps">
+        <div class="ns-item reveal"><p>Aprovação desta proposta de serviços.</p></div>
+        <div class="ns-item reveal"><p>Assinatura do contrato de prestação de serviços.</p></div>
+        <div class="ns-item reveal"><p>Reunião de briefing inicial (Kick-off) para coleta de materiais e acessos das duas marcas.</p></div>
+      </div>
+      <p class="note reveal">Este documento é uma proposta comercial e está sujeito a alterações conforme negociação.</p>
+    </section>
+  </main>
+
+  <footer class="contact">
+    <div class="contact-inner">
+      <h2 class="reveal">Vamos <span class="grad">começar?</span></h2>
+      <p class="sub reveal">Marcelo, ao aprovar, você já gera o contrato das duas marcas e assina gratuitamente pelo gov.br — tudo por aqui.</p>
+      <div class="cta-row reveal">
+        <button class="btn btn-primary" data-approve><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Aprovar proposta</button>
+        <a class="btn btn-ghost" href="https://wa.me/5511944955034?text=Ol%C3%A1%20Alessandra%2C%20vi%20a%20proposta%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 01-12.6 7.4L3 20l1.1-5.3A8.5 8.5 0 1121 11.5z"/></svg> Falar no WhatsApp</a>
+      </div>
+      <div class="contact-meta">
+        <span class="b">NEURIN · ALESSANDRA ROSÁRIO</span>
+        <span>www.neurin.ai · alessandra.rosario@neurin.ai</span>
+        <span>(11) 94495-5034</span>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<!-- ===================== VIEW: CONTRATO ===================== -->
+<div id="view-contrato">
+  <nav class="cnav">
+    <span class="brand"><span class="dot"></span>NEURIN</span>
+    <button class="back" data-back>← Voltar à proposta</button>
+  </nav>
+  <div class="wrap">
+    <div class="eyebrow">Aprovação da Proposta</div>
+    <h1 class="ctitle">Contrato de <span class="grad">Prestação de Serviços</span></h1>
+    <p class="csub">Preencha os dados, revise o contrato, baixe em PDF e assine gratuitamente pelo gov.br. Leva menos de 5 minutos.</p>
+
+    <div class="steps">
+      <div class="stp on" id="s1"><div class="n">Passo 01</div><div class="t">Seus dados</div></div>
+      <div class="stp" id="s2"><div class="n">Passo 02</div><div class="t">Revisar e baixar</div></div>
+      <div class="stp" id="s3"><div class="n">Passo 03</div><div class="t">Assinar no gov.br</div></div>
+      <div class="stp" id="s4"><div class="n">Passo 04</div><div class="t">Enviar assinado</div></div>
+    </div>
+
+    <div class="panel" id="panel-form">
+      <h2>Passo 1 · Dados da empresa contratante</h2>
+      <p class="hint">Preencha os dados da empresa que assinará o contrato (o contrato cobre as duas marcas).</p>
+      <div class="grid">
+        <div class="f full"><label for="razao">Empresa contratante (Razão Social) <span>*</span></label><input id="razao" type="text" placeholder="Ex.: SAP Telecom Ltda."></div>
+        <div class="f"><label for="doc">CNPJ <span>*</span></label><input id="doc" type="text" placeholder="00.000.000/0000-00" inputmode="numeric"></div>
+        <div class="f"><label for="resp">Nome do responsável <span>*</span></label><input id="resp" type="text" placeholder="Ex.: Marcelo Almeida"></div>
+        <div class="f full"><label for="end">Endereço completo <span>*</span></label><input id="end" type="text" placeholder="Rua, número, bairro, cidade/UF"></div>
+        <div class="f"><label for="email">E-mail <span>*</span></label><input id="email" type="email" placeholder="voce@email.com"></div>
+        <div class="f"><label for="fone">WhatsApp <span>*</span></label><input id="fone" type="tel" placeholder="(11) 90000-0000"></div>
+        <div class="f"><label for="venc">Dia do vencimento <span>*</span></label><select id="venc"><option value="">Escolha…</option><option value="05">Dia 05</option><option value="15">Dia 15</option><option value="20">Dia 20</option></select></div>
+        <div class="f"><label for="inicio">Início dos serviços <span>*</span></label><input id="inicio" type="date"></div>
+      </div>
+      <div class="msg" id="msg"></div>
+      <div class="row"><button class="btn btn-primary" id="btn-gerar">Gerar contrato →</button></div>
+    </div>
+
+    <div class="ok" id="ok"><h3>Aprovação registrada ✅</h3><p>A Alessandra já foi avisada por e-mail e você recebeu uma cópia. Agora é só baixar o contrato e assinar no gov.br.</p></div>
+
+    <div id="doc-wrap">
+      <div class="panel" id="panel-doc">
+        <h2>Passo 2 · Revise e baixe o contrato</h2>
+        <p class="hint">Confira os dados e clique em “Baixar contrato em PDF” — na janela que abrir, escolha <b>“Salvar como PDF”</b>.</p>
+        <div class="doc" id="doc"></div>
+        <div class="row" id="doc-actions">
+          <button class="btn btn-primary" id="btn-pdf"><svg viewBox="0 0 24 24"><path d="M12 3v13M7 12l5 5 5-5M4 21h16"/></svg> Baixar contrato em PDF</button>
+          <button class="btn btn-ghost" id="btn-editar">Editar meus dados</button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2>Passo 3 · Assinar gratuitamente no gov.br</h2>
+        <p class="hint">A assinatura do gov.br é gratuita e tem validade jurídica. É preciso conta gov.br nível <b>Prata</b> ou <b>Ouro</b>.</p>
+        <div class="gsteps">
+          <div class="gs"><div class="k">1</div><div><h5>Acesse o assinador</h5><p>Entre em <a href="https://assinador.iti.br" target="_blank" rel="noopener">assinador.iti.br</a> e faça login com o gov.br.</p></div></div>
+          <div class="gs"><div class="k">2</div><div><h5>Envie o PDF</h5><p>Selecione o contrato que você acabou de baixar.</p></div></div>
+          <div class="gs"><div class="k">3</div><div><h5>Posicione e assine</h5><p>Clique no fim do contrato, confirme com o app gov.br e clique em “Assinar digitalmente”.</p></div></div>
+          <div class="gs"><div class="k">4</div><div><h5>Baixe o arquivo assinado</h5><p>Use “Baixar arquivo assinado” (não use imprimir, pois a assinatura não é mantida).</p></div></div>
+        </div>
+        <div class="row"><a class="btn btn-primary" href="https://assinador.iti.br" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 5l3 3"/></svg> Abrir o assinador gov.br</a></div>
+      </div>
+
+      <div class="panel">
+        <h2>Passo 4 · Envie o contrato assinado</h2>
+        <p class="hint">Depois de assinar, envie o PDF assinado para nós — é só anexar o arquivo:</p>
+        <div class="row" style="margin-top:6px">
+          <a class="btn btn-primary" id="btn-wa" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 01-12.6 7.4L3 20l1.1-5.3A8.5 8.5 0 1121 11.5z"/></svg> Enviar pelo WhatsApp</a>
+          <a class="btn btn-ghost" id="btn-mail" href="#"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg> Enviar por e-mail</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="cfoot">NEURIN SERVIÇOS DIGITAIS · CNPJ 47.710.747/0001-05<br>www.neurin.ai · alessandra.rosario@neurin.ai · (11) 94495-5034</div>
   </div>
-</header>
-
-<main>
-  <!-- INTRO -->
-  <section>
-    <div class="sec-head reveal">
-      <div class="eyebrow">Sobre a Neurin</div>
-      <h2>Transformando desafios em <span class="accent">oportunidades escaláveis</span></h2>
-    </div>
-    <p class="body reveal"><b style="color:var(--text)">Inovação sem estratégia é apenas custo.</b> Na Neurin, combinamos automação digital e Inteligência Artificial para revolucionar a conexão entre marcas e pessoas. Criamos experiências personalizadas que aceleram a decisão de compra e fidelizam o consumidor moderno.</p>
-    <p class="body reveal">Nossas soluções de marketing avançado e análise preditiva permitem que a SAP Telecom antecipe tendências, otimize processos em tempo real e ocupe uma posição de liderança no mercado de telecomunicações. Se o objetivo é eficiência operacional aliada a uma presença digital dominante, a Neurin é a sua parceira estratégica.</p>
-  </section>
-
-  <div class="divider"></div>
-
-  <!-- MISSÃO -->
-  <section>
-    <div class="mission reveal">
-      <div class="eyebrow" style="margin-bottom:22px">Nossa Missão</div>
-      <p class="quote">Transformar desafios em <em>oportunidades reais</em> de crescimento.</p>
-      <p>Capacitar empresas a alcançarem altos níveis de eficiência, escalabilidade e inovação, utilizando tecnologia para otimizar processos, reduzir custos e aumentar a competitividade — entregando soluções inteligentes, personalizadas e eficazes para cada necessidade de negócio.</p>
-      <p>A Neurin é mais do que uma empresa de tecnologia: somos o parceiro estratégico que leva o seu negócio ao futuro da automação e da inteligência artificial. Inove, automatize e lidere o seu mercado. O futuro é agora.</p>
-    </div>
-  </section>
-
-  <!-- DIAGNÓSTICO -->
-  <section>
-    <div class="sec-head reveal">
-      <div class="eyebrow">Análise de Perfil</div>
-      <h2>Diagnóstico atual <span class="accent">&amp; oportunidades</span></h2>
-    </div>
-    <div class="diag">
-      <div class="diag-item reveal"><div class="ix">01</div><div><h4>Análise Visual</h4><p>Identificação de pontos de melhoria na identidade visual para transmitir o conceito de “Conectividade de Alto Desempenho” e solidez tecnológica.</p></div></div>
-      <div class="diag-item reveal"><div class="ix">02</div><div><h4>Bio-Otimização</h4><p>Ajuste da biografia para que o potencial cliente entenda o diferencial da SAP Telecom — velocidade, estabilidade e suporte — em menos de 5 segundos.</p></div></div>
-      <div class="diag-item reveal"><div class="ix">03</div><div><h4>Engajamento</h4><p>Transição de um perfil meramente informativo para um perfil que gera conexão, confiança e desejo de contratação.</p></div></div>
-    </div>
-  </section>
-
-  <!-- PILARES -->
-  <section>
-    <div class="sec-head reveal">
-      <div class="eyebrow">Pilares da Estratégia</div>
-      <h2>Três frentes que trabalham <span class="accent">de forma integrada</span></h2>
-    </div>
-    <div class="pillars">
-      <div class="pillar reveal">
-        <div class="tag">I · O Feed</div>
-        <h3>Posicionamento de Autoridade</h3>
-        <ul>
-          <li><b>Autoridade.</b> Explicações técnicas simplificadas — ex.: por que a fibra óptica dedicada garante estabilidade.</li>
-          <li><b>Desejo.</b> Resultados reais: testes de velocidade, depoimentos e cases de cobertura.</li>
-          <li><b>Conexão.</b> Bastidores da operação, equipe técnica, presença local e valores.</li>
-          <li><b>Estética visual.</b> Cores e fontes que remetam à inovação, segurança e performance.</li>
-        </ul>
-      </div>
-      <div class="pillar reveal">
-        <div class="tag">II · Os Stories</div>
-        <h3>Relacionamento e Conversão</h3>
-        <ul>
-          <li><b>Humanização.</b> Mostrar pessoas e equipe gera confiança — fator decisivo na contratação.</li>
-          <li><b>Quebra de objeções.</b> Caixas de perguntas sobre preço, instalação, estabilidade, cobertura e fidelidade.</li>
-          <li><b>CTA.</b> Direcionamento constante para cotação de planos e verificação de cobertura.</li>
-        </ul>
-      </div>
-      <div class="pillar reveal">
-        <div class="tag">III · Tráfego Pago</div>
-        <h3>Máquina de Leads</h3>
-        <ul>
-          <li><b>Anúncios locais.</b> Campanhas segmentadas por área de cobertura — residências e empresas da região.</li>
-          <li><b>Campanha de “Cotação”.</b> Criativos que levam o interessado direto ao WhatsApp comercial da SAP Telecom.</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- CRONOGRAMA -->
-  <section>
-    <div class="sec-head reveal">
-      <div class="eyebrow">Plano de Ação</div>
-      <h2>Cronograma sugerido <span class="accent">em três fases</span></h2>
-    </div>
-    <div class="timeline">
-      <div class="phase reveal"><div class="num">01</div><div class="pname">Fase 1 · Ajustes</div><h4>Reestruturação da bio, identidade visual e destaques.</h4><div class="goal"><span>Objetivo</span>Passar credibilidade imediata.</div></div>
-      <div class="phase reveal"><div class="num">02</div><div class="pname">Fase 2 · Conteúdo</div><h4>Novo calendário de postagens e Reels em produção.</h4><div class="goal"><span>Objetivo</span>Aumentar o alcance e o engajamento.</div></div>
-      <div class="phase reveal"><div class="num">03</div><div class="pname">Fase 3 · Tração</div><h4>Início das campanhas de tráfego pago (Ads).</h4><div class="goal"><span>Objetivo</span>Gerar volume diário de leads qualificados.</div></div>
-    </div>
-  </section>
-
-  <!-- POR QUE INVESTIR -->
-  <section>
-    <div class="sec-head reveal">
-      <div class="eyebrow">Por que investir</div>
-    </div>
-    <div class="value reveal">
-      <p>O mercado de telecomunicações não vende apenas internet: vende <b>confiança, estabilidade e a certeza de estar sempre conectado.</b> Meu trabalho é garantir que a presença digital da SAP Telecom transmita a mesma excelência que a empresa entrega na operação — transformando seguidores em clientes fiéis e liberando o time comercial para focar onde ele é melhor: fechar contratos e atender.</p>
-    </div>
-  </section>
-
-  <div class="divider"></div>
-
-  <!-- ESCOPO -->
-  <section>
-    <div class="sec-head reveal">
-      <div class="eyebrow">Escopo de Serviço</div>
-      <h2>Um ecossistema digital <span class="accent">integrado</span></h2>
-      <p class="lead">Da atração de novos clientes até a fidelização — uma estrutura desenhada para elevar o posicionamento de marca, otimizar a presença digital e maximizar a geração de leads e vendas.</p>
-    </div>
-    <div class="services">
-      <div class="svc reveal">
-        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></div>
-        <div><h4>Gestão de Contas</h4><p>Administração profissional dos perfis sociais, com comunicação alinhada aos valores da marca e resposta às interações da audiência.</p></div>
-      </div>
-      <div class="svc reveal">
-        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3"/></svg></div>
-        <div><h4>Tráfego Pago (Meta &amp; Google)</h4><p>Gestão de anúncios segmentados no Facebook, Instagram e Google Ads para atrair clientes prontos para a contratação.</p></div>
-      </div>
-      <div class="svc reveal">
-        <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 11l15-6v14L3 13z"/><path d="M3 11v2a2 2 0 002 2h1"/></svg></div>
-        <div><h4>Campanhas de Vendas e Engajamento</h4><p>Ações promocionais sazonais e estratégias de conteúdo focadas em aumentar a interação e o fechamento de contratos.</p></div>
-      </div>
-      <div class="svc reveal">
-        <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 5l3 3"/></svg></div>
-        <div><h4>Criação de Conteúdo</h4><p>Produção de artes, roteiros para Reels e legendas estratégicas focadas em educar e converter o seguidor em cliente.</p></div>
-      </div>
-    </div>
-
-    <div class="sec-head reveal" style="margin:64px 0 0">
-      <div class="eyebrow">Metodologia de Trabalho</div>
-    </div>
-    <div class="method">
-      <div class="step reveal"><div class="sk">Etapa 01</div><h4>Diagnóstico e Planejamento</h4><p>Análise do cenário atual e definição de metas de curto e médio prazo.</p></div>
-      <div class="step reveal"><div class="sk">Etapa 02</div><h4>Execução e Otimização</h4><p>Publicações constantes e acompanhamento diário das métricas para o melhor custo por lead.</p></div>
-      <div class="step reveal"><div class="sk">Etapa 03</div><h4>Relatórios Mensais</h4><p>Apresentação de resultados, volume de leads gerados e ROI (Retorno sobre o Investimento).</p></div>
-    </div>
-  </section>
-
-  <!-- INVESTIMENTO -->
-  <section>
-    <div class="sec-head reveal">
-      <div class="eyebrow">Investimento e Condições</div>
-      <h2>Um plano que <span class="accent">acompanha o crescimento</span></h2>
-    </div>
-    <div class="pricing">
-      <div class="price reveal">
-        <div class="period">Meses 01 ao 03</div>
-        <p class="desc">Setup, ajustes de funil e início de captação.</p>
-        <div class="amount">R$ 1.700<small> /mês</small></div>
-      </div>
-      <div class="price feat reveal">
-        <div class="badge">Performance</div>
-        <div class="period">A partir do Mês 04</div>
-        <p class="desc">Gestão de performance e otimização avançada.</p>
-        <div class="amount">R$ 2.200<small> /mês</small></div>
-      </div>
-    </div>
-    <div class="fidelity reveal"><span class="dot"></span><span><b>Fidelidade contratual:</b> mínimo de 05 meses.</span></div>
-  </section>
-
-  <!-- PRÓXIMOS PASSOS -->
-  <section>
-    <div class="sec-head reveal">
-      <div class="eyebrow">Próximos Passos</div>
-      <h2>Para darmos início <span class="accent">à transformação</span></h2>
-    </div>
-    <div class="nextsteps">
-      <div class="ns-item reveal"><p>Aprovação desta proposta de serviços.</p></div>
-      <div class="ns-item reveal"><p>Assinatura do contrato de prestação de serviços.</p></div>
-      <div class="ns-item reveal"><p>Reunião de briefing inicial (Kick-off) para coleta de materiais e acessos.</p></div>
-    </div>
-    <p class="note reveal">Este documento é uma proposta comercial e está sujeito a alterações conforme negociação.</p>
-  </section>
-</main>
-
-<!-- CONTATO -->
-<footer class="contact" id="contato">
-  <div class="contact-inner">
-    <h2 class="reveal">Vamos <span class="grad">conversar?</span></h2>
-    <p class="sub reveal">Marcelo, estou à disposição para alinhar os detalhes e dar o pontapé inicial na presença digital da SAP Telecom.</p>
-    <div class="cta-row reveal">
-      <a class="btn btn-primary" href="https://wa.me/5511948725034?text=Ol%C3%A1%20Alessandra%2C%20vi%20a%20proposta%20da%20Neurin%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 01-12.6 7.4L3 20l1.1-5.3A8.5 8.5 0 1121 11.5z"/></svg>
-        Falar no WhatsApp
-      </a>
-      <a class="btn btn-ghost" href="mailto:alessandra.rosario@neurin.ai?subject=Proposta%20Neurin%20-%20SAP%20Telecom">
-        <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
-        Enviar e-mail
-      </a>
-    </div>
-    <div class="contact-meta">
-      <span class="brand">NEURIN · Alessandra Rosário</span>
-      <span>www.neurin.ai · alessandra.rosario@neurin.ai</span>
-      <span>(11) 94872-5034 · (11) 94495-5034</span>
-    </div>
-  </div>
-</footer>
+</div>
 
 <script>
-  // scroll progress
-  const prog=document.getElementById('progress');
-  const onScroll=()=>{const h=document.documentElement;
-    const p=h.scrollTop/(h.scrollHeight-h.clientHeight);
-    prog.style.width=(p*100)+'%';
-    document.querySelector('nav').style.background=h.scrollTop>40?'rgba(6,13,20,.82)':'rgba(6,13,20,.55)';
-  };
-  document.addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* ====== CONFIG DO CONTRATO ====== */
+const CFG = {
+  cliente: "SAP Telecom & SAP Consultoria",
+  valorInicial: "R$ 3.000,00 (três mil reais)",
+  valorFinal: "R$ 4.000,00 (quatro mil reais)",
+  mesesIniciais: 3,
+  vigencia: 5,
+  servicos: [
+    "Gestão profissional das contas das duas marcas (SAP Telecom e SAP Consultoria) nas redes sociais.",
+    "Criação de conteúdo — artes, roteiros, legendas e criativos — com apoio de Inteligência Artificial.",
+    "Gestão de campanhas de tráfego pago nas plataformas Meta (Facebook e Instagram) e Google Ads, conforme a verba disponibilizada pela CONTRATANTE.",
+    "Produção e publicação de conteúdo no LinkedIn para as duas marcas.",
+    "Entregáveis semanais, para cada marca: 3 (três) posts no feed, 3 (três) stories, 3 (três) posts no LinkedIn e até 4 (quatro) campanhas ativas (conforme a verba).",
+    "1 (uma) reunião presencial mensal para alinhamento de metas e expectativas.",
+    "2 (duas) idas mensais ao local para gravação e produção de conteúdo.",
+    "Relatórios mensais de desempenho, com resultados e volume de leads gerados."
+  ]
+};
+const WHATS = "5511944955034";
+const EMAIL_NEURIN = "alessandra.rosario@neurin.ai";
 
-  // reveal on scroll
-  const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
-  document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(Math.min(i%4,3)*60)+'ms';io.observe(el);});
+const $ = id => document.getElementById(id);
+const F = ["razao","doc","resp","end","email","fone","venc","inicio"];
 
-  // neural / signal mesh
-  (function(){
-    const reduce=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
-    const cv=document.getElementById('mesh'),ctx=cv.getContext('2d');
-    let w,h,dpr,nodes=[],pulses=[],raf;
-    const MINT=[0,224,168],CYAN=[56,201,224];
-    function resize(){dpr=Math.min(window.devicePixelRatio||1,2);
-      w=cv.clientWidth;h=cv.clientHeight;cv.width=w*dpr;cv.height=h*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);build();}
-    function build(){
-      const count=Math.round(Math.min(64,Math.max(26,(w*h)/26000)));
-      nodes=[];
-      for(let i=0;i<count;i++){
-        nodes.push({x:Math.random()*w,y:Math.random()*h,
-          vx:(Math.random()-.5)*.22,vy:(Math.random()-.5)*.22,
-          r:Math.random()*1.6+.8});
-      }
-    }
-    const DIST=150;
-    function neighbors(n){const out=[];for(const m of nodes){if(m===n)continue;
-      const dx=m.x-n.x,dy=m.y-n.y,d=Math.hypot(dx,dy);if(d<DIST)out.push({m,d});}return out;}
-    function spawnPulse(){
-      if(nodes.length<2)return;
-      const a=nodes[(Math.random()*nodes.length)|0];
-      const nb=neighbors(a);if(!nb.length)return;
-      const b=nb[(Math.random()*nb.length)|0].m;
-      pulses.push({a,b,t:0,sp:.012+Math.random()*.02,c:Math.random()<.5?MINT:CYAN});
-    }
-    function frame(){
-      ctx.clearRect(0,0,w,h);
-      for(const n of nodes){n.x+=n.vx;n.y+=n.vy;
-        if(n.x<0||n.x>w)n.vx*=-1;if(n.y<0||n.y>h)n.vy*=-1;}
-      // edges
-      for(let i=0;i<nodes.length;i++){const a=nodes[i];
-        for(let j=i+1;j<nodes.length;j++){const b=nodes[j];
-          const d=Math.hypot(a.x-b.x,a.y-b.y);
-          if(d<DIST){const o=(1-d/DIST)*.5;
-            ctx.strokeStyle='rgba(0,224,168,'+o.toFixed(3)+')';ctx.lineWidth=.6;
-            ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();}}}
-      // nodes
-      for(const n of nodes){ctx.beginPath();ctx.arc(n.x,n.y,n.r,0,7);
-        ctx.fillStyle='rgba(90,240,206,.85)';ctx.fill();}
-      // pulses
-      for(let k=pulses.length-1;k>=0;k--){const p=pulses[k];p.t+=p.sp;
-        if(p.t>=1){pulses.splice(k,1);continue;}
-        const x=p.a.x+(p.b.x-p.a.x)*p.t,y=p.a.y+(p.b.y-p.a.y)*p.t;
-        const g=ctx.createRadialGradient(x,y,0,x,y,6);
-        const c=p.c;g.addColorStop(0,'rgba('+c[0]+','+c[1]+','+c[2]+',.95)');
-        g.addColorStop(1,'rgba('+c[0]+','+c[1]+','+c[2]+',0)');
-        ctx.fillStyle=g;ctx.beginPath();ctx.arc(x,y,6,0,7);ctx.fill();}
-      if(Math.random()<.05)spawnPulse();
-      raf=requestAnimationFrame(frame);
-    }
-    function staticDraw(){
-      ctx.clearRect(0,0,w,h);
-      for(let i=0;i<nodes.length;i++){const a=nodes[i];
-        for(let j=i+1;j<nodes.length;j++){const b=nodes[j];const d=Math.hypot(a.x-b.x,a.y-b.y);
-          if(d<DIST){ctx.strokeStyle='rgba(0,224,168,'+((1-d/DIST)*.4).toFixed(3)+')';
-            ctx.lineWidth=.6;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();}}}
-      for(const n of nodes){ctx.beginPath();ctx.arc(n.x,n.y,n.r,0,7);
-        ctx.fillStyle='rgba(90,240,206,.8)';ctx.fill();}
-    }
-    window.addEventListener('resize',()=>{cancelAnimationFrame(raf);resize();reduce?staticDraw():frame();});
-    resize();reduce?staticDraw():frame();
-  })();
+/* navegação entre proposta e contrato */
+function showContrato(){$("view-proposta").classList.add("hide");$("view-contrato").classList.add("show");window.scrollTo(0,0);}
+function voltar(){$("view-contrato").classList.remove("show");$("view-proposta").classList.remove("hide");window.scrollTo(0,0);}
+document.querySelectorAll("[data-approve]").forEach(b=>b.addEventListener("click",showContrato));
+document.querySelectorAll("[data-back]").forEach(b=>b.addEventListener("click",voltar));
+
+function fmtData(iso){if(!iso)return"";const[a,m,d]=iso.split("-");
+  const meses=["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
+  return `${d} de ${meses[parseInt(m,10)-1]} de ${a}`;}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+function dados(){const o={};F.forEach(k=>o[k]=$(k).value.trim());return o;}
+
+function montarContrato(d){
+  const hoje=new Date().toLocaleDateString("pt-BR",{day:"2-digit",month:"long",year:"numeric"});
+  return `
+  <h3>CONTRATO DE PRESTAÇÃO DE SERVIÇOS DE MARKETING DIGITAL</h3>
+  <p class="lead-c">Gestão integrada das marcas SAP Telecom e SAP Consultoria</p>
+  <h4>DAS PARTES</h4>
+  <p><b>CONTRATADA:</b> NEURIN SERVIÇOS DIGITAIS, inscrita no CNPJ sob o nº 47.710.747/0001-05, com sede na Alameda dos Eucaliptos, 97, São Paulo/SP, neste ato representada por Alessandra Rosário.</p>
+  <p><b>CONTRATANTE:</b> ${esc(d.razao)}, inscrita no CNPJ sob o nº ${esc(d.doc)}, com endereço em ${esc(d.end)}, neste ato representada por ${esc(d.resp)}, e-mail ${esc(d.email)}, telefone ${esc(d.fone)}.</p>
+  <h4>CLÁUSULA 1ª — DO OBJETO</h4>
+  <p>Prestação, pela CONTRATADA, de serviços de marketing digital para as marcas <b>SAP Telecom</b> e <b>SAP Consultoria</b>, compreendendo:</p>
+  <ul>${CFG.servicos.map(s=>`<li>${s}</li>`).join("")}</ul>
+  <h4>CLÁUSULA 2ª — DO VALOR E DA FORMA DE PAGAMENTO</h4>
+  <p><b>2.1.</b> Pela gestão das duas marcas, a CONTRATANTE pagará à CONTRATADA:</p>
+  <ul>
+    <li>Do 1º ao ${CFG.mesesIniciais}º mês: <b>${CFG.valorInicial}</b> mensais;</li>
+    <li>A partir do ${CFG.mesesIniciais+1}º mês: <b>${CFG.valorFinal}</b> mensais.</li>
+  </ul>
+  <p><b>2.2.</b> Pagamento por <b>PIX</b>, com vencimento no <b>dia ${esc(d.venc)}</b> de cada mês.</p>
+  <p><b>2.3.</b> O atraso acarretará multa de <b>1% (um por cento) ao mês</b> sobre o valor em atraso.</p>
+  <p><b>2.4.</b> A CONTRATADA poderá suspender os serviços em caso de inadimplência superior a 15 (quinze) dias.</p>
+  <h4>CLÁUSULA 3ª — DA VERBA DE ANÚNCIOS</h4>
+  <p><b>3.1.</b> Os valores da Cláusula 2ª referem-se <b>exclusivamente aos serviços</b> da CONTRATADA, <b>não incluindo</b> a verba de anúncios.</p>
+  <p><b>3.2.</b> A verba das campanhas é de responsabilidade da CONTRATANTE e paga <b>diretamente às plataformas</b> (Meta e Google), em nome da CONTRATANTE.</p>
+  <h4>CLÁUSULA 4ª — DO PRAZO E DA VIGÊNCIA</h4>
+  <p><b>4.1.</b> Início em <b>${fmtData(d.inicio)}</b> e vigência mínima de <b>${CFG.vigencia} (cinco) meses</b>.</p>
+  <p><b>4.2.</b> Encerrado o prazo mínimo, prorroga-se por prazo indeterminado, podendo qualquer parte rescindir mediante aviso prévio de 30 (trinta) dias.</p>
+  <h4>CLÁUSULA 5ª — DA RESCISÃO ANTECIPADA</h4>
+  <p><b>5.1.</b> A rescisão pela CONTRATANTE antes do prazo mínimo sujeita-a ao pagamento de multa equivalente a <b>2 (duas) mensalidades</b> vigentes.</p>
+  <p><b>5.2.</b> Em qualquer hipótese, exige-se <b>aviso prévio de, no mínimo, 30 (trinta) dias</b>.</p>
+  <h4>CLÁUSULA 6ª — DAS OBRIGAÇÕES DA CONTRATADA</h4>
+  <ul><li>Executar os serviços com zelo e técnica;</li><li>Manter a CONTRATANTE informada e enviar relatório mensal;</li><li>Realizar 1 reunião presencial mensal e 2 idas mensais para gravação;</li><li>Manter sigilo sobre as informações a que tiver acesso.</li></ul>
+  <h4>CLÁUSULA 7ª — DAS OBRIGAÇÕES DA CONTRATANTE</h4>
+  <ul><li>Efetuar os pagamentos nas datas acordadas;</li><li>Fornecer acessos (redes das duas marcas, gerenciador de anúncios, etc.) e materiais;</li><li>Custear diretamente a verba de anúncios;</li><li>Responder às aprovações em prazo razoável;</li><li>Responsabilizar-se pela veracidade das informações divulgadas.</li></ul>
+  <h4>CLÁUSULA 8ª — DOS RESULTADOS</h4>
+  <p><b>8.1.</b> A CONTRATADA empregará seus melhores esforços técnicos. Por se tratar de atividade sujeita a fatores externos, <b>não há garantia de resultados específicos</b> de vendas, faturamento ou número de leads.</p>
+  <h4>CLÁUSULA 9ª — DA PROPRIEDADE DOS MATERIAIS</h4>
+  <p><b>9.1.</b> Os materiais produzidos e pagos são de propriedade da CONTRATANTE. A CONTRATADA poderá usá-los em seu portfólio, salvo manifestação em contrário.</p>
+  <h4>CLÁUSULA 10ª — CONFIDENCIALIDADE E LGPD</h4>
+  <p><b>10.1.</b> As partes mantêm sigilo sobre as informações confidenciais e observam a Lei nº 13.709/2018 (LGPD).</p>
+  <h4>CLÁUSULA 11ª — DA ASSINATURA ELETRÔNICA</h4>
+  <p><b>11.1.</b> As partes reconhecem a validade da assinatura eletrônica, nos termos da Lei nº 14.063/2020 e da MP nº 2.200-2/2001, incluindo a realizada pela plataforma gov.br.</p>
+  <h4>CLÁUSULA 12ª — DO FORO</h4>
+  <p><b>12.1.</b> Fica eleito o foro da Comarca de São Paulo/SP para dirimir controvérsias oriundas deste contrato.</p>
+  <p style="margin-top:18px">E, por estarem justas e contratadas, as partes assinam eletronicamente.</p>
+  <p>São Paulo, ${hoje}.</p>
+  <div class="sig">
+    <div><div class="ln"></div><b>NEURIN SERVIÇOS DIGITAIS</b>CNPJ 47.710.747/0001-05<br>Alessandra Rosário</div>
+    <div><div class="ln"></div><b>${esc(d.razao)}</b>CNPJ ${esc(d.doc)}<br>${esc(d.resp)}</div>
+  </div>
+  <p class="note-sig">Espaço reservado para a assinatura eletrônica gov.br.</p>`;
+}
+
+function validar(d){
+  let ok=true;F.forEach(k=>{const el=$(k);if(!d[k]){el.classList.add("err");ok=false;}else el.classList.remove("err");});
+  if(!ok){$("msg").textContent="Por favor, preencha todos os campos.";return false;}
+  if(!/^[\w.+-]+@[\w-]+\.[a-zA-Z]{2,}$/.test(d.email)){$("email").classList.add("err");$("msg").textContent="Informe um e-mail válido.";return false;}
+  $("msg").textContent="";return true;
+}
+
+let enviado=false;
+async function notificar(d){
+  if(enviado)return;enviado=true;
+  try{
+    await fetch("/api/contrato",{method:"POST",headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({cliente:CFG.cliente,razao:d.razao,doc:d.doc,resp:d.resp,endereco:d.end,
+        email:d.email,fone:d.fone,vencimento:d.venc,inicio:d.inicio,
+        valorInicial:CFG.valorInicial,valorFinal:CFG.valorFinal,url:location.href})});
+    $("ok").classList.add("show");
+  }catch(e){enviado=false;}
+}
+
+$("btn-gerar").addEventListener("click",()=>{
+  const d=dados();if(!validar(d))return;
+  $("doc").innerHTML=montarContrato(d);
+  $("doc-wrap").classList.add("show");$("panel-form").style.display="none";
+  ["s2","s3","s4"].forEach(s=>$(s).classList.add("on"));
+  const resumo=`Olá! Sou ${d.resp} (${d.razao}). Aprovei a proposta da Neurin para SAP Telecom e SAP Consultoria e estou enviando o contrato assinado pelo gov.br em anexo.`;
+  $("btn-wa").href=`https://wa.me/${WHATS}?text=${encodeURIComponent(resumo)}`;
+  $("btn-mail").href=`mailto:${EMAIL_NEURIN}?subject=${encodeURIComponent("Contrato assinado — "+d.razao)}&body=${encodeURIComponent(resumo+"\n\n(Anexe aqui o PDF assinado no gov.br.)")}`;
+  notificar(d);
+  window.scrollTo({top:0,behavior:"smooth"});
+});
+$("btn-editar").addEventListener("click",()=>{$("panel-form").style.display="block";$("doc-wrap").classList.remove("show");window.scrollTo({top:0,behavior:"smooth"});});
+$("btn-pdf").addEventListener("click",()=>window.print());
+
+/* progress + reveal + mesh */
+const prog=$("progress");
+addEventListener("scroll",()=>{const h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%";},{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}}),{threshold:.1});
+document.querySelectorAll(".reveal").forEach((el,i)=>{el.style.transitionDelay=(Math.min(i%3,2)*55)+"ms";io.observe(el);});
+
+(function(){
+  const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
+  const cv=$("mesh");if(!cv)return;const ctx=cv.getContext("2d");
+  let w,h,dpr,nodes=[],pulses=[],raf;const MINT=[0,224,168],CYAN=[56,201,224];
+  function resize(){dpr=Math.min(devicePixelRatio||1,2);w=cv.clientWidth;h=cv.clientHeight;cv.width=w*dpr;cv.height=h*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);build();}
+  function build(){const c=Math.round(Math.min(64,Math.max(26,(w*h)/26000)));nodes=[];for(let i=0;i<c;i++)nodes.push({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.22,vy:(Math.random()-.5)*.22,r:Math.random()*1.6+.8});}
+  const D=150;
+  function nb(n){const o=[];for(const m of nodes){if(m===n)continue;if(Math.hypot(m.x-n.x,m.y-n.y)<D)o.push(m);}return o;}
+  function pulse(){if(nodes.length<2)return;const a=nodes[(Math.random()*nodes.length)|0];const n=nb(a);if(!n.length)return;const b=n[(Math.random()*n.length)|0];pulses.push({a,b,t:0,sp:.012+Math.random()*.02,c:Math.random()<.5?MINT:CYAN});}
+  function fr(){ctx.clearRect(0,0,w,h);
+    for(const n of nodes){n.x+=n.vx;n.y+=n.vy;if(n.x<0||n.x>w)n.vx*=-1;if(n.y<0||n.y>h)n.vy*=-1;}
+    for(let i=0;i<nodes.length;i++){const a=nodes[i];for(let j=i+1;j<nodes.length;j++){const b=nodes[j];const d=Math.hypot(a.x-b.x,a.y-b.y);if(d<D){ctx.strokeStyle="rgba(0,224,168,"+((1-d/D)*.5).toFixed(3)+")";ctx.lineWidth=.6;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();}}}
+    for(const n of nodes){ctx.beginPath();ctx.arc(n.x,n.y,n.r,0,7);ctx.fillStyle="rgba(90,240,206,.85)";ctx.fill();}
+    for(let k=pulses.length-1;k>=0;k--){const p=pulses[k];p.t+=p.sp;if(p.t>=1){pulses.splice(k,1);continue;}const x=p.a.x+(p.b.x-p.a.x)*p.t,y=p.a.y+(p.b.y-p.a.y)*p.t,c=p.c;const g=ctx.createRadialGradient(x,y,0,x,y,6);g.addColorStop(0,"rgba("+c[0]+","+c[1]+","+c[2]+",.95)");g.addColorStop(1,"rgba("+c[0]+","+c[1]+","+c[2]+",0)");ctx.fillStyle=g;ctx.beginPath();ctx.arc(x,y,6,0,7);ctx.fill();}
+    if(Math.random()<.05)pulse();raf=requestAnimationFrame(fr);}
+  function stat(){ctx.clearRect(0,0,w,h);for(let i=0;i<nodes.length;i++){const a=nodes[i];for(let j=i+1;j<nodes.length;j++){const b=nodes[j];const d=Math.hypot(a.x-b.x,a.y-b.y);if(d<D){ctx.strokeStyle="rgba(0,224,168,"+((1-d/D)*.4).toFixed(3)+")";ctx.lineWidth=.6;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();}}}for(const n of nodes){ctx.beginPath();ctx.arc(n.x,n.y,n.r,0,7);ctx.fillStyle="rgba(90,240,206,.8)";ctx.fill();}}
+  addEventListener("resize",()=>{cancelAnimationFrame(raf);resize();reduce?stat():fr();});
+  resize();reduce?stat():fr();
+})();
 </script>
 </body>
 </html>
